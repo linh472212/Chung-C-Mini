@@ -1,0 +1,11 @@
+D:\Đồ án\QLDichVu\bin\Debug\QLDichVu.exe.config
+D:\Đồ án\QLDichVu\bin\Debug\QLDichVu.exe
+D:\Đồ án\QLDichVu\bin\Debug\QLDichVu.pdb
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.csproj.AssemblyReference.cache
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.csproj.SuggestedBindingRedirects.cache
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.frmQuanlyLoaiDV.resources
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.Properties.Resources.resources
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.csproj.GenerateResource.cache
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.csproj.CoreCompileInputs.cache
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.exe
+D:\Đồ án\QLDichVu\obj\Debug\QLDichVu.pdb

@@ -1,0 +1,35 @@
+C:\Users\LUAN\source\repos\QuanLyChungCu\bin\Debug\QuanLyChungCu.exe
+C:\Users\LUAN\source\repos\QuanLyChungCu\bin\Debug\QuanLyChungCu.exe.config
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.csproj.AssemblyReference.cache
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.DangNhap.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.Form1.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.HoaDon.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.FromHopDong.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.Properties.Resources.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.QuanLyDichVu.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.dgvHopDong.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.TinhTienDicVu.resources
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.csproj.GenerateResource.cache
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.csproj.CoreCompileInputs.cache
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.exe
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.pdb
+C:\Users\LUAN\source\repos\QuanLyChungCu\bin\Debug\QuanLyChungCu.pdb
+C:\Users\LUAN\source\repos\QuanLyChungCu\obj\Debug\QuanLyChungCu.QuanLyLoaiPhong.resources
+D:\Đồ án\QuanLyChungCu\bin\Debug\QuanLyChungCu.exe.config
+D:\Đồ án\QuanLyChungCu\bin\Debug\QuanLyChungCu.exe
+D:\Đồ án\QuanLyChungCu\bin\Debug\QuanLyChungCu.pdb
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.csproj.AssemblyReference.cache
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.csproj.SuggestedBindingRedirects.cache
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.DangNhap.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.Form1.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.HoaDon.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.FromHopDong.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.Properties.Resources.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.QuanLyDichVu.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.dgvHopDong.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.QuanLyLoaiPhong.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.TinhTienDicVu.resources
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.csproj.GenerateResource.cache
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.csproj.CoreCompileInputs.cache
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.exe
+D:\Đồ án\QuanLyChungCu\obj\Debug\QuanLyChungCu.pdb
